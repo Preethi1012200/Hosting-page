@@ -1,0 +1,115 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pricing-section {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #f4f7fc;
+}
+
+.pricing-section h2 {
+    font-size: 36px;
+    color: #172554;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 50px;
+}
+
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.plan {
+    position: relative;
+    background-color: white;
+    padding: 40px 25px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.plan:hover {
+    transform: translateY(-10px);
+}
+
+.popular {
+    border: 2px solid #2563eb;
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.plan h3 {
+    font-size: 25px;
+    color: #172554;
+}
+
+.price {
+    font-size: 35px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 20px 0;
+}
+
+.price span {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.plan li {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #475569;
+}
+
+.choose-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.choose-btn:hover {
+    background-color: #1e40af;
+}
+
+@media (max-width: 768px) {
+    .pricing {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-section {
+        padding: 50px 5%;
+    }
+}
